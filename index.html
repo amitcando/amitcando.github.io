@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Amit Kumar — Web Developer</title>
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="home">
+<header class="wrap">
+  <a href="#home" class="avatar" aria-label="Amit Kumar home"><img src="portrait.png" alt=""></a>
+  <nav aria-label="Main navigation">
+    <a href="#home" aria-current="location">Home</a>
+    <a href="#education">Education</a>
+    <a href="#experience">Experience</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main>
+  <section class="hero wrap">
+    <div class="intro">
+      <span class="badge"><b>&lt;/&gt;</b> Web Developer</span>
+      <h1>Hi, I’m<br><em>Amit Kumar</em></h1>
+      <p>I’m a web developer who loves building clean, responsive websites and turning ideas into interactive experiences.</p>
+      <div class="actions">
+        <a class="button" href="#projects">View Projects <span>↗</span></a>
+        <a class="button white" href="Amit-Kumar-CV.pdf" download>Download CV <svg viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 15v6h16v-6"/></svg></a>
+      </div>
+    </div>
+    <figure>
+      <img src="portrait.png" alt="Illustrative portrait of a developer at his desk">
+      <svg class="bulb" viewBox="0 0 100 114" aria-hidden="true">
+        <path fill="#ffda70" d="M39 82C40 68 19 63 21 42C23 8 76 8 79 42C81 63 63 69 63 81Z"/>
+        <path d="M36 82C36 67 17 65 17 42C18 7 73 5 76 40Q78 54 65 67Q59 73 60 81M43 80Q42 38 34 45T53 51Q65 37 54 42Q48 44 51 81M36 81L61 80L60 97L38 98ZM37 88L61 85M38 94L60 91M42 99Q48 111 56 98M46 7V1M17 15L10 8M9 39L1 38M13 64L6 70M77 15L84 7M86 38L96 36M83 62L91 67"/>
+      </svg>
+      <span class="code" aria-hidden="true">&lt;/&gt;</span>
+      <svg class="arrow" viewBox="0 0 150 80" aria-hidden="true"><path d="M144 69C89 80 42 27 77 19C110 13 80 88 9 15M10 44L7 11L42 16"/></svg>
+    </figure>
+  </section>
+  <!-- Replace sample credentials and project links before publishing. -->
+  <section id="education" class="wrap block">
+    <h2>Education</h2>
+    <article class="entry">
+      <svg class="logo" role="img" aria-label="College crest" viewBox="0 0 80 80"><circle cx="40" cy="40" r="39" fill="#203959"/><circle cx="40" cy="40" r="34" stroke="#ffda75" fill="none"/><path fill="#ffda75" d="M15 32L40 17 65 32V35H15ZM20 38H26V54H20ZM31 38H37V54H31ZM43 38H49V54H43ZM54 38H60V54H54ZM16 57H64V61H16Z"/></svg>
+      <div><h3>B.Tech in Computer Science</h3><p>Delhi Technological University</p></div>
+      <div class="details"><strong>2020 – 2024</strong><p>New Delhi, India</p></div>
+    </article>
+  </section>
+  <section id="experience" class="pink block">
+    <h2>Experience</h2>
+    <article class="entry wrap">
+      <svg class="logo" viewBox="0 0 80 80" role="img" aria-label="Pixel Studio logo"><rect width="80" height="80" rx="20" fill="#372458"/><path fill="#ffb2cf" d="M19 16H48V25H60V47H49V56H34V67H19Z"/><path fill="#372458" d="M34 29H46V43H34Z"/></svg>
+      <div><h3>Frontend Developer</h3><p>Pixel Studio · Full-time</p></div>
+      <div class="details"><strong>July 2024 – Present</strong><p>Bengaluru, India</p></div>
+    </article>
+  </section>
+  <section id="certifications" class="block wrap">
+    <h2>Certifications</h2>
+    <!-- Replace this example with your certificate title, issuer and issue date. -->
+    <article class="entry">
+      <svg class="logo" viewBox="0 0 80 80" aria-hidden="true" stroke="#2a201d" stroke-width="2.5" stroke-linejoin="round">
+        <path fill="#f8a9b7" d="M23 43 10 74l15-5 8 9 8-29 8 29 8-9 14 5-14-32Z"/>
+        <circle cx="40" cy="31" r="28" fill="#ffda73"/>
+        <circle cx="40" cy="31" r="21" fill="#fff9ec"/>
+        <path d="m29 31 7 7 15-15" fill="none" stroke="#ae382d" stroke-width="5" stroke-linecap="round"/>
+      </svg>
+      <div><h3>Responsive Web Design</h3><p>freeCodeCamp</p></div>
+      <div class="details"><strong>Issued <time datetime="2024-06">June 2024</time></strong><p>Sample credential</p></div>
+    </article>
+  </section>
+  <section id="projects" class="block wrap">
+    <h2>Projects</h2>
+    <div class="grid">
+      <article><div class="mark">✓</div><h3>SortableJS</h3><p>Reorder lists and cards with drag and drop.</p><a href="https://github.com/SortableJS/Sortable">GitHub ↗</a></article>
+      <article><div class="mark">☀︎</div><h3>Open-Meteo</h3><p>Check local weather and explore weekly forecasts.</p><a href="https://open-meteo.com/">Live site ↗</a></article>
+      <article><div class="mark">♫</div><h3>APlayer</h3><p>Embed music and playlists in a web page.</p><a href="https://github.com/DIYgod/APlayer">GitHub ↗</a></article>
+    </div>
+  </section>
+  <section id="contact" class="block">
+    <h2>Contact</h2>
+    <form>
+      <label>Name<input name="sender" autocomplete="name" required></label>
+      <label>Email<input type="email" name="email" autocomplete="email" required></label>
+      <label>Mobile (optional)<input type="tel" name="mobile" autocomplete="tel"></label>
+      <label>Message<textarea name="message" rows="5" required></textarea></label>
+      <button class="button">Open email draft ↗</button>
+      <small role="status"></small>
+    </form>
+  </section>
+</main>
+<footer><div class="wrap"><span>© 2026 Amit Kumar</span>
+  <div class="socials">
+    <a href="https://github.com/" aria-label="GitHub" title="GitHub">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.19 1.78 1.19 1.04 1.77 2.72 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.58-.3-5.29-1.29-5.29-5.74 0-1.27.45-2.31 1.2-3.13-.12-.29-.52-1.48.12-3.08 0 0 .98-.31 3.19 1.19a11 11 0 0 1 5.8 0c2.22-1.5 3.19-1.19 3.19-1.19.64 1.6.24 2.79.12 3.08.75.82 1.2 1.86 1.2 3.13 0 4.46-2.72 5.44-5.3 5.73.42.36.79 1.07.79 2.16v3.18c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>
+    </a>
+    <a href="https://x.com/" aria-label="X" title="X">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M1 2h6.8l5.55 7.42L19.8 2h2.1l-7.56 8.68L23 22h-6.8l-5.98-7.86L3.4 22H1.3l7.94-9.14ZM4.17 3.55l12.8 16.9h2.83L7 3.55Z"/></svg>
+    </a>
+    <a href="https://www.linkedin.com/" aria-label="LinkedIn" title="LinkedIn">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2ZM4.3 9.3v10.4h3.2V9.3ZM5.9 4a1.88 1.88 0 1 0 0 3.76A1.88 1.88 0 0 0 5.9 4ZM9.6 9.3v10.4h3.2v-5.15c0-1.38.27-2.72 1.98-2.72 1.68 0 1.71 1.58 1.71 2.8v5.07h3.2v-5.72c0-2.81-.6-4.94-3.86-4.94-1.56 0-2.62.86-3.05 1.67h-.04V9.3Z"/></svg>
+    </a>
+    <a href="https://www.youtube.com/" aria-label="YouTube" title="YouTube">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 3.5s-7.5 0-9.35.5a3 3 0 0 0-2.13 2.13C0 8 0 12 0 12s0 4 .52 5.87A3 3 0 0 0 2.65 20c1.85.5 9.35.5 9.35.5s7.5 0 9.35-.5a3 3 0 0 0 2.13-2.13C24 16 24 12 24 12s0-4-.52-5.87A3 3 0 0 0 21.35 4C19.5 3.5 12 3.5 12 3.5ZM9.5 8.3v7.4L16 12Z"/></svg>
+    </a>
+  </div>
+</div></footer>
+</body>
+</html>
+
