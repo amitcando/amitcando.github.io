@@ -13,7 +13,7 @@ window.addEventListener("resize", highlightSection);
 highlightSection();
 
 // Replace with your email address before publishing.
-const recipient = "amit.kumar@example.com";
+const recipient = "amitthecoders@gmail.com";
 document.querySelector("form").addEventListener("submit", event => {
   event.preventDefault();
   const form = event.currentTarget;
